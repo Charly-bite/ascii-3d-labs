@@ -2,49 +2,20 @@
 
 Experimentos en código puro sin motores 3D ni librerías externas compartidos en [@carlos_veces](https://www.instagram.com/carlos_veces/) (Instagram & Threads).
 
-## 1. Árbol de Navidad 3D en ASCII (`ascii_christmas_tree.py`)
-Proyección 3D con z-buffer, guirnalda en espiral, nieve y colores ANSI en terminal:
-```bash
-python ascii_christmas_tree.py
-```
-
-## 2. Agujero Negro 3D con lente gravitacional (`ascii_black_hole.py`)
-Disco de acreción rotatorio, anillo de fotones, efecto Doppler relativista y arcos de Einstein en Python puro:
-```bash
-python ascii_black_hole.py
-```
-
-## 3. Medusa Bioluminiscente 3D en ASCII (`ascii_jellyfish.py`)
-Campana translúcida con pulsación senoidal y 10 tentáculos con retardo de fase en terminal:
-```bash
-python ascii_jellyfish.py
-```
-
-## 4. Galaxia Espiral 3D sin motor (`ascii_galaxy.py`)
-900 estrellas en brazos espirales logarítmicos, núcleo dorado y proyección en perspectiva pura:
-```bash
-python ascii_galaxy.py
-```
-
-## 5. Doble Hélice ADN 3D en ASCII (`ascii_dna_helix.py`)
-Pares de bases `A-T` / `C-G` y cadenas de fosfato rotando con z-buffer y sombreado por profundidad:
-```bash
-python ascii_dna_helix.py
-```
-
-## 6. Isla Nocturna y Faro en 2 Colores (`night_lighthouse_island.py`)
-Haz de faro volumétrico giratorio, ventanas titilantes y reflejos en el agua en dos colores:
-```bash
-python night_lighthouse_island.py
-```
-
-## 7. Android Wi-Fi Agent Starter (`android_wifi_agent_starter.py`)
-Script base de automatización sobre Android físico vía ADB Wi-Fi + `uiautomator` XML sin root:
-```bash
-adb tcpip 5555
-adb connect <IP_LOCAL_O_TAILSCALE>:5555
-python android_wifi_agent_starter.py
-```
+## Catálogo de scripts (`python <archivo>.py`)
+1. **`ascii_christmas_tree.py`** — Árbol de Navidad 3D con z-buffer, guirnalda en espiral y nieve.
+2. **`ascii_black_hole.py`** — Agujero Negro 3D Gargantua con lente gravitacional y efecto Doppler.
+3. **`ascii_jellyfish.py`** — Medusa 3D bioluminiscente con campana pulsante y tentáculos con retardo de fase.
+4. **`ascii_galaxy.py`** — Galaxia espiral 3D de 900 estrellas con rotación diferencial.
+5. **`ascii_dna_helix.py`** — Doble hélice de ADN en 3D con pares `A-T` / `C-G` y z-buffer.
+6. **`night_lighthouse_island.py`** — Isla nocturna con faro giratorio volumétrico y reflejos en 2 colores.
+7. **`ascii_cyber_donut.py`** — Dona / toroide 3D neón con normales de superficie y sombreado Lambert.
+8. **`ascii_lorenz_chaos.py`** — Atractor de Lorenz 3D (efecto mariposa: dos trayectorias separadas por `0.0001`).
+9. **`ascii_matrix_3d.py`** — Lluvia digital Matrix con paralaje de 3 capas de profundidad.
+10. **`ascii_saturn_3d.py`** — Planeta Saturno 3D con anillos, división de Cassini y oclusión por z-buffer.
+11. **`ascii_fractal_snowflake.py`** — Copo de nieve cristalino fractal de Koch rotando en 3D.
+12. **`ascii_fireworks_3d.py`** — Show de fuegos artificiales con física balística y gravedad en ASCII.
+13. **`android_wifi_agent_starter.py`** — Base de automatización Android físico vía ADB Wi-Fi + `uiautomator` XML sin root.
 
 ---
 Hecho por **Carlos Aceves** (`@carlos_veces`) · Licenciado bajo MIT.
